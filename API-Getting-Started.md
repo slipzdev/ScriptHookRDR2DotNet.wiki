@@ -75,7 +75,7 @@ Now you should have a new setup script file, to check, make sure it looks someth
 
 ### Calling Natives
 * In order to call native functions, you need to make sure "using RDR2.Native;" is in your source.
-* To call a native, use Function.Call(), if your native returns a value, use Function.Call<return type>()
+* To call a native, use Function.Call(), if your native returns a value, use `Function.Call<return type>()`
 * Named natives can be called using the Hash enum. i.e Hash.PLAYER_PED_ID
 * In the case of a native without a name, we can call the native directly, and casting it to the Hash enum
 `(Hash)0xAE99FB955581844A`
