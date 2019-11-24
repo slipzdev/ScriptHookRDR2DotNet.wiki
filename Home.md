@@ -1,3 +1,3 @@
 ## ScriptHookRDR2DotNet Wiki
 
-**Press Getting Started for a brief tutorial on setting up scripts.**
+*Press _"API Getting Started"_ for a brief tutorial on setting up scripts.
